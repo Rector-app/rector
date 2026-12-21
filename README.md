@@ -16,13 +16,13 @@ Vragen, ideeën, werkt iets niet, of wil je toestemming voor iets uit de [licent
 
 ## Wat zit erin?
 
-- Beter swipen in de agenda en een weekoverzicht
-- Uitgevallen lessen blijven zichtbaar
-- Cijfers met grafieken en "Wat moet ik halen?"
-- Huiswerk afvinken en inleveren met je camera
-- Berichten met mappen, zoeken en swipen
+- Beter swipen in de agenda
+- Weekoverzicht
+- Overzichtelijke studiewijzers
+- Opgeruimde interface en sidebar
 - Meldingen bij roosterwijzigingen en nieuwe cijfers
-- Widgets en snelkoppelingen
+- Widgets voor op je homepagina
+- En nog veel meer
 
 ## Installeren
 
@@ -59,9 +59,9 @@ De code van Rector en de patcher is geschreven door AI (Claude). Ik bepaal wat e
 
 ## Licentie
 
-Je mag Rector en de patcher gratis gebruiken en de link naar deze pagina delen. Kopiëren, aanpassen of zelf verspreiden mag alleen met mijn schriftelijke toestemming vooraf, en geld verdienen met Rector alleen als ik daar uitdrukkelijk toestemming voor geef. Er is geen garantie. De volledige tekst staat in [LICENSE](LICENSE). De patcher bevat open-source onderdelen van anderen, met hun eigen licenties: zie [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
+Je mag Rector en de patcher gratis gebruiken en ongewijzigd met anderen delen. Je mag het niet onder je eigen naam verspreiden of doen alsof jij het hebt gemaakt. Aanpassen of stukken ervan in je eigen werk gebruiken mag alleen met mijn schriftelijke toestemming vooraf, en geld verdienen met Rector alleen als ik daar uitdrukkelijk toestemming voor geef. Er is geen garantie. De volledige tekst staat in [LICENSE](LICENSE). De patcher bevat open-source onderdelen van anderen, met hun eigen licenties: zie [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
 
-*English:* you may use Rector and the patcher for free and share the link to this page. Copying, changing or distributing it yourself needs my written permission in advance, and making money with Rector needs my explicit permission. There is no warranty. The full text, in Dutch and English, is in [LICENSE](LICENSE). Third-party components are listed in [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
+*English:* you may use Rector and the patcher for free and share unchanged copies. You may not distribute it under your own name or claim you made it. Changing it or using parts of it in your own work needs my written permission in advance, and making money with Rector needs my explicit permission. There is no warranty. The full text, in Dutch and English, is in [LICENSE](LICENSE). Third-party components are listed in [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
 
 ---
 
