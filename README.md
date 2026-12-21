@@ -59,9 +59,9 @@ De code van Rector en de patcher is geschreven door AI (Claude). Ik bepaal wat e
 
 ## Licentie
 
-Je mag Rector en de patcher gratis gebruiken en ongewijzigd met anderen delen. Je mag het niet onder je eigen naam verspreiden of doen alsof jij het hebt gemaakt. Aanpassen of stukken ervan in je eigen werk gebruiken mag alleen met mijn schriftelijke toestemming vooraf, en geld verdienen met Rector alleen als ik daar uitdrukkelijk toestemming voor geef. Er is geen garantie. De volledige tekst staat in [LICENSE](LICENSE). De patcher bevat open-source onderdelen van anderen, met hun eigen licenties: zie [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
+Rector valt onder de licentie [Creative Commons Naamsvermelding-NietCommercieel-GeenAfgeleideWerken 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.nl) (CC BY-NC-ND 4.0). Je mag Rector gratis gebruiken en ongewijzigd delen, als je vermeldt dat het van Rector komt. Je mag er geen geld mee verdienen en geen aangepaste versies verspreiden. Wil je iets wat de licentie niet toestaat? Vraag het via **close.hay4284@fastmail.com**. Er is geen garantie. Meer uitleg staat in [NOTICE](NOTICE), de volledige tekst in [LICENSE.nl](LICENSE.nl) (Nederlands) en [LICENSE](LICENSE) (Engels). De patcher bevat open-source onderdelen van anderen, met hun eigen licenties: zie [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
 
-*English:* you may use Rector and the patcher for free and share unchanged copies. You may not distribute it under your own name or claim you made it. Changing it or using parts of it in your own work needs my written permission in advance, and making money with Rector needs my explicit permission. There is no warranty. The full text, in Dutch and English, is in [LICENSE](LICENSE). Third-party components are listed in [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
+*English:* Rector is licensed under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). You may use it for free and share it unchanged, as long as you credit Rector. You may not make money with it or distribute changed versions. For anything else, ask at **close.hay4284@fastmail.com**. There is no warranty. See [NOTICE](NOTICE) and [LICENSE](LICENSE).
 
 ---
 

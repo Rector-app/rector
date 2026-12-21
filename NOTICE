@@ -1,0 +1,64 @@
+Rector
+
+Copyright (c) 2026 Rector Dev
+
+Nederlands
+==========
+
+Rector (de Rector Patcher, het Rector-pakket dat de patcher downloadt,
+en de teksten en afbeeldingen in deze repository) valt onder de
+Creative Commons Naamsvermelding-NietCommercieel-GeenAfgeleideWerken
+4.0 Internationaal licentie (CC BY-NC-ND 4.0). De volledige tekst staat
+in LICENSE.nl (Nederlands) en LICENSE (Engels), en op
+https://creativecommons.org/licenses/by-nc-nd/4.0/deed.nl
+
+In het kort:
+- Je mag Rector gratis gebruiken en ongewijzigd met anderen delen, als
+  je vermeldt dat het van Rector komt, met een link naar
+  https://github.com/Rector-app/rector. Doe niet alsof jij het hebt
+  gemaakt.
+- Niet commercieel: je mag geen geld verdienen met Rector.
+- Geen afgeleide werken: je mag geen aangepaste versies verspreiden.
+- Wil je iets wat de licentie niet toestaat, zoals een aangepaste
+  versie delen of er geld mee verdienen? Vraag toestemming via
+  close.hay4284@fastmail.com.
+- Er is geen garantie (artikel 5 van de licentie). Controleer
+  belangrijke informatie altijd in de officiële Magister-app of bij je
+  school.
+
+Rector is niet gemaakt door Iddink en is niet verbonden met Iddink of
+Magister. Magister is een merk van Iddink. Rector bevat geen code van
+Magister: de patcher past de Magister-app aan op je eigen telefoon.
+
+De patcher bevat open-source onderdelen van anderen. Daarvoor gelden
+hun eigen licenties: zie THIRD_PARTY_NOTICES.
+
+English
+=======
+
+Rector (the Rector Patcher, the Rector package the patcher downloads,
+and the texts and images in this repository) is licensed under the
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
+International license (CC BY-NC-ND 4.0). The full text is in LICENSE
+(English) and LICENSE.nl (Dutch), and at
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+In short:
+- You may use Rector for free and share it unchanged with others, as
+  long as you credit Rector with a link to
+  https://github.com/Rector-app/rector. Don't present it as your own.
+- NonCommercial: you may not make money with Rector.
+- NoDerivatives: you may not distribute changed versions.
+- Want to do something the license doesn't allow, like sharing a
+  changed version or making money with it? Ask for permission at
+  close.hay4284@fastmail.com.
+- There is no warranty (section 5 of the license). Always check
+  important information in the official Magister app or with your
+  school.
+
+Rector is not made by Iddink and is not affiliated with Iddink or
+Magister. Magister is a trademark of Iddink. Rector contains no Magister
+code: the patcher changes the Magister app on your own phone.
+
+The patcher contains open-source components made by others. They are
+covered by their own licences: see THIRD_PARTY_NOTICES.
