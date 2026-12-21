@@ -1,0 +1,93 @@
+Licentie voor Rector / Licence for Rector
+
+Nederlands staat eerst, de Engelse vertaling daaronder. Als de twee
+verschillen, geldt de Nederlandse tekst.
+
+Dutch comes first, the English translation below it. If the two differ,
+the Dutch text applies.
+
+========================================================================
+Nederlands
+========================================================================
+
+Copyright (c) 2026 Rector Dev. Alle rechten voorbehouden.
+
+"Het werk" is de Rector Patcher, het Rector-pakket dat de patcher
+downloadt, en de teksten en afbeeldingen in deze repository.
+
+1. Gebruiken mag
+   Je mag de Rector Patcher en Rector gratis gebruiken voor jezelf.
+   Je mag ook de link naar deze GitHub-pagina met anderen delen.
+
+2. Al het andere alleen met toestemming vooraf
+   Je mag het werk niet kopiëren, aanpassen, zelf verspreiden of in je
+   eigen werk gebruiken, tenzij je daar vooraf schriftelijk toestemming
+   voor hebt gekregen. Vraag dat via close.hay4284@fastmail.com.
+   Toestemming geldt alleen voor wat er in die toestemming staat.
+
+3. Geld verdienen alleen met uitdrukkelijke toestemming
+   Je mag geen geld verdienen met het werk, bijvoorbeeld door het te
+   verkopen, er een betaalde dienst mee aan te bieden, er advertenties bij
+   te tonen of het in een betaald product te stoppen, tenzij je daar
+   uitdrukkelijk schriftelijk toestemming voor hebt gekregen.
+   Toestemming om het werk te gebruiken of aan te passen geeft niet vanzelf
+   ook toestemming om er geld mee te verdienen.
+
+4. Geen garantie
+   Het werk wordt gegeven zoals het is, zonder enige garantie. Voor zover
+   de wet dat toestaat, is de maker niet aansprakelijk voor schade door het
+   gebruik ervan, bijvoorbeeld door een verkeerd getoond cijfer of rooster.
+   Controleer belangrijke informatie altijd in de officiële Magister-app of
+   bij je school.
+
+5. Niet officieel
+   Rector is niet gemaakt door Iddink en is niet met Iddink of Magister
+   verbonden. Magister is een merk van Iddink. Het werk bevat geen code van
+   Magister: de patcher past de Magister-app aan op je eigen telefoon.
+
+6. Onderdelen van anderen
+   De patcher bevat open-source onderdelen van anderen. Daarvoor gelden hun
+   eigen licenties (zie THIRD_PARTY_NOTICES). Deze licentie beperkt die
+   onderdelen niet.
+
+========================================================================
+English
+========================================================================
+
+Copyright (c) 2026 Rector Dev. All rights reserved.
+
+"The work" means the Rector Patcher, the Rector package that the patcher
+downloads, and the texts and images in this repository.
+
+1. Using it is allowed
+   You may use the Rector Patcher and Rector for yourself, free of charge.
+   You may also share the link to this GitHub page with others.
+
+2. Everything else only with permission in advance
+   You may not copy, change, distribute yourself or use the work in your
+   own work, unless you have received written permission in advance.
+   Ask for it at close.hay4284@fastmail.com. Permission only covers what
+   that permission says.
+
+3. Making money only with explicit permission
+   You may not make money with the work, for example by selling it,
+   offering a paid service with it, showing ads with it or putting it in a
+   paid product, unless you have received explicit written permission for
+   that. Permission to use or change the work does not by itself include
+   permission to make money with it.
+
+4. No warranty
+   The work is provided as it is, without any warranty. As far as the law
+   allows, the maker is not liable for damage caused by using it, for
+   example by a grade or timetable that is shown wrongly. Always check
+   important information in the official Magister app or with your school.
+
+5. Not official
+   Rector is not made by Iddink and is not affiliated with Iddink or
+   Magister. Magister is a trademark of Iddink. The work contains no
+   Magister code: the patcher changes the Magister app on your own phone.
+
+6. Other people's components
+   The patcher contains open-source components made by others. They are
+   covered by their own licences (see THIRD_PARTY_NOTICES). This licence
+   does not restrict those components.
