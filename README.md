@@ -8,11 +8,11 @@
 
 <p align="center"><a href="INSTALL.md">Installatiegids</a>: alle stappen, met wat je moet tikken als Android waarschuwt</p>
 
-> **Onofficieel.** Rector is niet van Iddink of Magister. Het is een hobbyproject van een leerling. Gebruik op eigen risico.
+> **Onofficieel.** Rector is niet van Magister, Schoologica, Sanoma of Iddink. Het is een hobbyproject van een leerling. Gebruik op eigen risico.
 
 ## Contact
 
-Vragen, ideeën, werkt iets niet, of wil je toestemming voor iets uit de [licentie](#licentie)? Mail me op **close.hay4284@fastmail.com**. In Rector kan het ook met de feedback-knop in het menu.
+Vragen, ideeën, werkt iets niet, of wil je toestemming voor iets uit de [licentie](#licentie)? Mail me op **pyxelflux@fastmail.com**. In Rector kan het ook met de feedback-knop in het menu.
 
 ## Wat zit erin?
 
@@ -21,6 +21,8 @@ Vragen, ideeën, werkt iets niet, of wil je toestemming voor iets uit de [licent
 - Overzichtelijke studiewijzers
 - Opgeruimde interface en sidebar
 - Meldingen bij roosterwijzigingen en nieuwe cijfers
+- Inschrijven voor activiteiten vanaf je telefoon
+- Opdrachten inleveren vanaf je telefoon
 - Widgets voor op je homepagina
 - En nog veel meer
 
@@ -35,7 +37,7 @@ Alle stappen, met wat je moet tikken als Android waarschuwt, staan in de [instal
 
 ## Waarom een patcher?
 
-- **Auteursrecht.** De Magister-app is van Iddink. Ik mag die app niet aangepast verspreiden. Daarom deel ik alleen mijn eigen toevoegingen, en zet de patcher die op je telefoon in de Magister-app die je al hebt.
+- **Auteursrecht.** De Magister-app is van Sanoma Schoologica (vroeger Iddink Digital). Ik mag die app niet aangepast verspreiden. Daarom deel ik alleen mijn eigen toevoegingen, en zet de patcher die op je telefoon in de Magister-app die je al hebt.
 - **Updates.** Komt er een nieuwe versie van Rector, dan krijg je een melding en maakt de patcher de nieuwe versie voor je. Je blijft gewoon ingelogd.
 
 ## Hoe werkt het?
@@ -59,10 +61,10 @@ De code van Rector en de patcher is geschreven door AI (Claude). Ik bepaal wat e
 
 ## Licentie
 
-Rector valt onder de licentie [Creative Commons Naamsvermelding-NietCommercieel-GeenAfgeleideWerken 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.nl) (CC BY-NC-ND 4.0). Je mag Rector gratis gebruiken en ongewijzigd delen, als je vermeldt dat het van Rector komt. Je mag er geen geld mee verdienen en geen aangepaste versies verspreiden. Wil je iets wat de licentie niet toestaat? Vraag het via **close.hay4284@fastmail.com**. Er is geen garantie. Meer uitleg staat in [NOTICE](NOTICE), de volledige tekst in [LICENSE.nl](LICENSE.nl) (Nederlands) en [LICENSE](LICENSE) (Engels). De patcher bevat open-source onderdelen van anderen, met hun eigen licenties: zie [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
+Rector valt onder de licentie [Creative Commons Naamsvermelding-NietCommercieel-GeenAfgeleideWerken 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.nl) (CC BY-NC-ND 4.0). Je mag Rector gratis gebruiken en ongewijzigd delen, als je vermeldt dat het van Rector komt. Je mag er geen geld mee verdienen en geen aangepaste versies verspreiden. Wil je iets wat de licentie niet toestaat? Vraag het via **pyxelflux@fastmail.com**. Er is geen garantie. Meer uitleg staat in [NOTICE](NOTICE), de volledige tekst in [LICENSE.nl](LICENSE.nl) (Nederlands) en [LICENSE](LICENSE) (Engels). De patcher bevat open-source onderdelen van anderen, met hun eigen licenties: zie [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
 
-*English:* Rector is licensed under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). You may use it for free and share it unchanged, as long as you credit Rector. You may not make money with it or distribute changed versions. For anything else, ask at **close.hay4284@fastmail.com**. There is no warranty. See [NOTICE](NOTICE) and [LICENSE](LICENSE).
+*English:* Rector is licensed under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). You may use it for free and share it unchanged, as long as you credit Rector. You may not make money with it or distribute changed versions. For anything else, ask at **pyxelflux@fastmail.com**. There is no warranty. See [NOTICE](NOTICE) and [LICENSE](LICENSE).
 
 ---
 
-Magister is een merk van Iddink. Rector is niet verbonden aan Iddink en wordt niet door Iddink ondersteund.
+Magister is een product van Sanoma Schoologica B.V. (vroeger Iddink Digital). Rector is niet verbonden aan Magister, Schoologica, Sanoma of Iddink en wordt niet door hen ondersteund.

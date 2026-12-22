@@ -3,7 +3,7 @@
 Rector is een fijnere app voor Magister: een duidelijkere agenda, cijfers per vak, widgets en meldingen.
 Je installeert het met de **Rector Patcher**. Die maakt Rector op je eigen telefoon, van de Magister-app die er al op staat.
 
-> **Onofficieel.** Rector is niet van Iddink of Magister. Het is een hobbyproject. Gebruik op eigen risico.
+> **Onofficieel.** Rector is niet van Magister, Schoologica, Sanoma of Iddink. Het is een hobbyproject. Gebruik op eigen risico.
 
 ## Wat heb je nodig?
 
@@ -65,4 +65,4 @@ Houd het icoon van Rector ingedrukt en kies **Verwijderen**. Daarna eventueel oo
 | "Magister is veranderd…" | Magister heeft een update gehad die Rector nog niet kent. Er is niets kapotgegaan; wacht op een update van Rector. |
 | "Te weinig opslag" | Maak ongeveer 300 MB vrij en probeer opnieuw. |
 | Rector doet raar na een Magister-update | Open de patcher en tik op **Opnieuw installeren**. |
-| Iets anders | Tik in de patcher op **Details kopiëren** en mail dat naar close.hay4284@fastmail.com. Er staan geen persoonlijke gegevens in. |
+| Iets anders | Tik in de patcher op **Details kopiëren** en mail dat naar pyxelflux@fastmail.com. Er staan geen persoonlijke gegevens in. |
