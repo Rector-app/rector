@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mm_dr_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingTop="3dp"
+    android:paddingBottom="3dp">
+    <TextView
+        android:id="@+id/mm_dr_hour"
+        android:layout_width="22dp"
+        android:layout_height="wrap_content"
+        android:textSize="13sp"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="@color/mm_d_sub"
+        android:singleLine="true" />
+    <TextView
+        android:id="@+id/mm_dr_time"
+        android:layout_width="44dp"
+        android:layout_height="wrap_content"
+        android:textSize="13sp"
+        android:textColor="@color/mm_d_sub"
+        android:singleLine="true" />
+    <TextView
+        android:id="@+id/mm_dr_subj"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="15sp"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="@color/mm_d_text"
+        android:singleLine="true"
+        android:ellipsize="end" />
+    <TextView
+        android:id="@+id/mm_dr_room"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="@color/mm_d_text"
+        android:paddingLeft="8dp"
+        android:singleLine="true" />
+</LinearLayout>

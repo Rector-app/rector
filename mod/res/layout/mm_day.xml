@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Dag": the whole day's timetable (DayWidget). A card; one row per lesson. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mm_d_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/mm_widget_bg"
+    android:paddingLeft="14dp"
+    android:paddingRight="14dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="8dp">
+    <TextView
+        android:id="@+id/mm_d_head"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VANDAAG"
+        android:textSize="11sp"
+        android:letterSpacing="0.06"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="@color/mm_d_sub"
+        android:singleLine="true"
+        android:paddingBottom="4dp" />
+    <LinearLayout
+        android:id="@+id/mm_d_rows"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" />
+    <TextView
+        android:id="@+id/mm_d_empty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Geen lessen"
+        android:textSize="15sp"
+        android:textColor="@color/mm_d_text"
+        android:paddingTop="6dp"
+        android:visibility="gone" />
+</LinearLayout>

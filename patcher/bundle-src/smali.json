@@ -1,0 +1,61 @@
+{
+ "_comment": "Dex hooks, the same edits tools/build.sh makes on apktool's smali. Applied to baksmali text of each class; see patcher/DESIGN.md.",
+ "moveToNewDex": [
+  "Lkotlinx/serialization/"
+ ],
+ "edits": [
+  {
+   "class": "Lcrc644754253aa68b445f/HybridWebViewClient;",
+   "kind": "insertAfter",
+   "anchor": "    invoke-direct {p0, p1, p2}, Lcrc644754253aa68b445f/HybridWebViewClient;->n_onPageFinished(Landroid/webkit/WebView;Ljava/lang/String;)V\n",
+   "text": "\n    invoke-static {p1, p2}, Lnl/magistermod/Inject;->onPageFinished(Landroid/webkit/WebView;Ljava/lang/String;)V\n"
+  },
+  {
+   "class": "Lcrc644754253aa68b445f/HybridWebViewClient;",
+   "kind": "insertAfter",
+   "anchor": "    invoke-direct {p0, p1, p2, p3}, Lcrc644754253aa68b445f/HybridWebViewClient;->n_onPageStarted(Landroid/webkit/WebView;Ljava/lang/String;Landroid/graphics/Bitmap;)V\n",
+   "text": "\n    invoke-static {p1, p2}, Lnl/magistermod/Inject;->onPageStarted(Landroid/webkit/WebView;Ljava/lang/String;)V\n"
+  },
+  {
+   "class": "Lcrc644754253aa68b445f/HybridWebViewClient;",
+   "kind": "replace",
+   "anchor": ".method public shouldOverrideUrlLoading(Landroid/webkit/WebView;Landroid/webkit/WebResourceRequest;)Z\n    .locals 0\n",
+   "text": ".method public shouldOverrideUrlLoading(Landroid/webkit/WebView;Landroid/webkit/WebResourceRequest;)Z\n    .locals 1\n\n    invoke-static {p1, p2}, Lnl/magistermod/Inject;->shouldOverride(Landroid/webkit/WebView;Landroid/webkit/WebResourceRequest;)Z\n\n    move-result v0\n\n    if-eqz v0, :mm_pass\n\n    const/4 v0, 0x1\n\n    return v0\n\n    :mm_pass\n"
+  },
+  {
+   "class": "Lcrc6488302ad6e9e4df1a/MauiApplication;",
+   "kind": "methodGuard",
+   "method": ".method public onCreate()V",
+   "call": "invoke-static {}, Lnl/magistermod/Bg;->skip()Z",
+   "ret": "return-void"
+  },
+  {
+   "class": "Lcrc6488302ad6e9e4df1a/MauiApplication;",
+   "kind": "methodGuard",
+   "method": ".method public onLowMemory()V",
+   "call": "invoke-static {}, Lnl/magistermod/Bg;->skip()Z",
+   "ret": "return-void"
+  },
+  {
+   "class": "Lcrc6488302ad6e9e4df1a/MauiApplication;",
+   "kind": "methodGuard",
+   "method": ".method public onTrimMemory(I)V",
+   "call": "invoke-static {}, Lnl/magistermod/Bg;->skip()Z",
+   "ret": "return-void"
+  },
+  {
+   "class": "Lcrc6488302ad6e9e4df1a/MauiApplication;",
+   "kind": "methodGuard",
+   "method": ".method public onConfigurationChanged(Landroid/content/res/Configuration;)V",
+   "call": "invoke-static {}, Lnl/magistermod/Bg;->skip()Z",
+   "ret": "return-void"
+  },
+  {
+   "class": "Lcrc644754253aa68b445f/HybridWebViewBridge;",
+   "kind": "methodGuard",
+   "method": ".method public invokeAction(Ljava/lang/String;)V",
+   "call": "invoke-static {p1}, Lnl/magistermod/Inject;->onBridge(Ljava/lang/String;)Z",
+   "ret": "return-void"
+  }
+ ]
+}

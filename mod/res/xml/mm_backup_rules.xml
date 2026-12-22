@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android backup up to Android 11: only Rector's own settings.
+     Never the login (the app's accounts file, its preferences with the token state) or caches. -->
+<full-backup-content>
+    <include domain="file" path="mmplus/settings.json"/>
+    <include domain="file" path="mmplus/sw.json"/>
+    <include domain="file" path="mmplus/abbr.json"/>
+    <include domain="sharedpref" path="magisterplus.xml"/>
+</full-backup-content>

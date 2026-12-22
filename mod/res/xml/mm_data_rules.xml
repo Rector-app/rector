@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: the same for backups and phone-to-phone transfer. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="file" path="mmplus/settings.json"/>
+        <include domain="file" path="mmplus/sw.json"/>
+        <include domain="file" path="mmplus/abbr.json"/>
+        <include domain="sharedpref" path="magisterplus.xml"/>
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="mmplus/settings.json"/>
+        <include domain="file" path="mmplus/sw.json"/>
+        <include domain="file" path="mmplus/abbr.json"/>
+        <include domain="sharedpref" path="magisterplus.xml"/>
+    </device-transfer>
+</data-extraction-rules>

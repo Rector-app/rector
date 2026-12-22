@@ -55,6 +55,10 @@ Dat gebeurt helemaal op je telefoon en duurt ongeveer een halve minuut.
 - Je inlog blijft op je telefoon, net als in Magister. Rector praat alleen met de servers van Magister.
 - De patcher kijkt op GitHub of er updates zijn. Dat kun je uitzetten in de instellingen van de patcher.
 
+## Broncode
+
+Alle code van Rector en de patcher staat in deze repository, zodat iedereen kan nakijken wat Rector doet. In [Broncode](BRONCODE.md) lees je waar je gegevens heen gaan, waar je dat in de code vindt en hoe je controleert of de download echt van deze code is gemaakt.
+
 ## Gemaakt met AI
 
 De code van Rector en de patcher is geschreven door AI (Claude). Ik bepaal wat erin komt en test het.

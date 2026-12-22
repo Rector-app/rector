@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="agenda" android:enabled="true" android:icon="@drawable/mm_sc_agenda" android:shortcutShortLabel="@string/mm_sc_agenda">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="nl.schoolmaster.magister.mobile.mod" android:targetClass="nl.magistermod.ShortcutActivity" android:data="mmplus://open/Agenda" />
+    </shortcut>
+    <shortcut android:shortcutId="huiswerk" android:enabled="true" android:icon="@drawable/mm_sc_huiswerk" android:shortcutShortLabel="@string/mm_sc_huiswerk">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="nl.schoolmaster.magister.mobile.mod" android:targetClass="nl.magistermod.ShortcutActivity" android:data="mmplus://open/Huiswerk" />
+    </shortcut>
+    <shortcut android:shortcutId="cijfers" android:enabled="true" android:icon="@drawable/mm_sc_cijfers" android:shortcutShortLabel="@string/mm_sc_cijfers">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="nl.schoolmaster.magister.mobile.mod" android:targetClass="nl.magistermod.ShortcutActivity" android:data="mmplus://open/Cijfers" />
+    </shortcut>
+    <shortcut android:shortcutId="berichten" android:enabled="true" android:icon="@drawable/mm_sc_berichten" android:shortcutShortLabel="@string/mm_sc_berichten">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="nl.schoolmaster.magister.mobile.mod" android:targetClass="nl.magistermod.ShortcutActivity" android:data="mmplus://open/Berichten" />
+    </shortcut>
+</shortcuts>

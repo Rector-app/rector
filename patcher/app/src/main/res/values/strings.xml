@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rector Patcher</string>
+
+    <!-- intro -->
+    <string name="intro_title">Welkom bij Rector</string>
+    <string name="intro_body">Rector is een fijnere app voor Magister: een duidelijkere agenda, cijfers per vak, widgets en meldingen. Deze app, de Rector Patcher, maakt Rector voor je.</string>
+    <string name="intro_why_title">Waarom een patcher?</string>
+    <string name="intro_why">• <b>Auteursrecht.</b> De Magister-app is van Sanoma Schoologica (vroeger Iddink Digital). Ik mag die app niet aangepast verspreiden. Daarom deel ik alleen mijn eigen toevoegingen, en zet de patcher die op je telefoon in de Magister-app die je al hebt.\n• <b>Updates.</b> Komt er een nieuwe versie van Rector, dan krijg je een melding en maakt de patcher de nieuwe versie voor je. Je blijft gewoon ingelogd.</string>
+    <string name="intro_how_title">Hoe werkt het?</string>
+    <string name="intro_how">1. De patcher neemt de Magister-app die al op je telefoon staat.\n2. Hij voegt de verbeteringen van Rector toe.\n3. Hij ondertekent het resultaat met een sleutel die alleen op jouw telefoon bestaat.\n4. Android installeert Rector als aparte app, naast Magister.\n\nDat gebeurt helemaal op je telefoon en duurt ongeveer een halve minuut.</string>
+    <string name="intro_unofficial_title">Onofficieel</string>
+    <string name="intro_unofficial">Rector is niet van Magister, Schoologica, Sanoma of Iddink. Het is een hobbyproject van een leerling. Gebruik op eigen risico.</string>
+    <string name="intro_ai_title">Gemaakt met AI</string>
+    <string name="intro_ai">De code van Rector en de patcher is geschreven door AI (Claude). Ik bepaal wat erin komt en test het.</string>
+    <string name="intro_privacy_title">Je gegevens</string>
+    <string name="intro_privacy">• Er gaat niets naar mij: geen accountgegevens, geen data, geen statistieken.\n• Je inlog blijft op je telefoon, net als in Magister.\n• Updates komen van GitHub.</string>
+    <string name="intro_next">Verder</string>
+
+    <!-- home -->
+    <string name="home_subtitle">Patcher</string>
+    <string name="magister">Magister</string>
+    <string name="rector">Rector</string>
+    <string name="magister_missing">Niet geïnstalleerd. Installeer eerst Magister uit de Play Store.</string>
+    <string name="magister_ok">Versie %1$s · werkt met Rector</string>
+    <string name="magister_old">Versie %1$s is te oud. Update de Magister-app, of stuur een mailtje naar pyxelflux@fastmail.com als het niet lukt.</string>
+    <string name="magister_new">Versie %1$s. Deze versie van Magister is te nieuw en is nog niet ondersteund. Ik doe mijn best om dit binnen een paar dagen op te lossen. Als het te lang duurt, stuur dan een mailtje naar pyxelflux@fastmail.com.</string>
+    <string name="err_magister_old">Deze versie van Magister is te oud. Update de Magister-app, of stuur een mailtje naar pyxelflux@fastmail.com als het niet lukt. Er is niets veranderd.</string>
+    <string name="err_magister_new">Deze versie van Magister is te nieuw en is nog niet ondersteund. Ik doe mijn best om dit binnen een paar dagen op te lossen. Als het te lang duurt, stuur dan een mailtje naar pyxelflux@fastmail.com. Er is niets veranderd.</string>
+    <string name="mail_me">Mailtje sturen</string>
+    <string name="email" translatable="false">pyxelflux@fastmail.com</string>
+    <string name="open_play">Open de Play Store</string>
+    <string name="rector_missing">Nog niet geïnstalleerd</string>
+    <string name="rector_installed">Geïnstalleerd · versie %1$s</string>
+    <string name="rector_update">Versie %1$s geïnstalleerd. Versie %2$s is beschikbaar.</string>
+    <string name="rector_news">Nieuw in deze versie:\n%1$s</string>
+    <string name="btn_install">Rector installeren</string>
+    <string name="btn_update">Rector bijwerken</string>
+    <string name="btn_reinstall">Opnieuw installeren</string>
+    <string name="intro_again">Uitleg</string>
+    <string name="share">Delen</string>
+    <string name="share_text">Rector is een fijnere app voor Magister. Je installeert het met de Rector Patcher: %1$s</string>
+    <string name="features">Wat zit erin?</string>
+    <string name="how">Hoe werkt het?</string>
+    <string name="settings">Instellingen</string>
+    <string name="patcher_update">Er is een nieuwe versie van deze patcher.</string>
+    <string name="download">Downloaden</string>
+
+    <!-- permissions -->
+    <string name="perm_title">Eén toestemming nodig</string>
+    <string name="perm_body">Om Rector te installeren moet je deze app toestaan om apps te installeren. Android vraagt dat bij elke app die niet uit de Play Store komt.\n\nTik op Doorgaan, zet de schakelaar aan en ga terug.</string>
+    <string name="perm_go">Doorgaan</string>
+    <string name="notif_title">Meldingen</string>
+    <string name="notif_body">Mag de patcher een melding laten zien als het klaar is of als er een update is? Dat hoeft niet; het installeren werkt ook zonder.</string>
+    <string name="notif_yes">Ja, prima</string>
+    <string name="notif_no">Liever niet</string>
+
+    <!-- working -->
+    <string name="working_title">Rector wordt gemaakt</string>
+    <string name="working_hint">Dit duurt meestal een halve tot twee minuten. Je kunt de app verlaten; je krijgt een melding.</string>
+    <string name="step_check">Magister controleren</string>
+    <string name="step_merge">Magister inlezen</string>
+    <string name="step_code">Code aanpassen</string>
+    <string name="step_resources">Iconen en onderdelen toevoegen</string>
+    <string name="step_manifest">Instellingen aanpassen</string>
+    <string name="step_sign">Ondertekenen</string>
+    <string name="step_install">Installeren</string>
+    <string name="cancel">Annuleren</string>
+    <string name="install_confirm">Tik op Installeren of Bijwerken in het venster van Android.</string>
+    <string name="install_again">Venster van Android openen</string>
+
+    <!-- done / errors -->
+    <string name="done_title">Rector is geïnstalleerd</string>
+    <string name="done_title_update">Rector is bijgewerkt</string>
+    <string name="done_body_update">Je blijft gewoon ingelogd.\n\nLaat Magister op je telefoon staan: de patcher heeft het nodig voor updates.</string>
+    <string name="done_body">Je vindt Rector nu tussen je apps. Log in met je schoolaccount, net als in Magister.\n\nLaat Magister op je telefoon staan: de patcher heeft het nodig voor updates.</string>
+    <string name="open_rector">Rector openen</string>
+    <string name="back_home">Terug</string>
+    <string name="error_title">Dat ging niet goed</string>
+    <string name="err_source_changed">Magister is veranderd op een manier die deze versie van Rector nog niet kent. Er is niets aangepast. Wacht op een update van Rector.</string>
+    <string name="err_bad_source">De Magister-app op je telefoon lijkt niet de echte uit de Play Store te zijn, of is beschadigd. Installeer Magister opnieuw uit de Play Store.</string>
+    <string name="err_bad_bundle">Het Rector-pakket is beschadigd of te nieuw voor deze patcher. Werk de patcher bij.</string>
+    <string name="err_no_space">Er is te weinig opslag of geheugen. Maak ongeveer 300 MB vrij en probeer het opnieuw.</string>
+    <string name="err_cancelled">Gestopt. Er is niets veranderd.</string>
+    <string name="err_internal">Er ging iets mis in de patcher. Er is niets veranderd. Probeer het opnieuw; lukt het niet, stuur dan de details door.</string>
+    <string name="err_conflict">Er staat al een Rector op je telefoon die met een andere sleutel is gemaakt (bijvoorbeeld op een andere telefoon of met een oude patcher). Verwijder die Rector eerst en probeer het opnieuw. Daarna log je opnieuw in.</string>
+    <string name="err_install_aborted">Installeren geannuleerd. Je kunt het opnieuw proberen.</string>
+    <string name="err_install_storage">Er is te weinig opslag om Rector te installeren.</string>
+    <string name="err_install_blocked">Android heeft het installeren geblokkeerd. Kijk of Play Protect of een beheerder installeren tegenhoudt.</string>
+    <string name="err_install">Android kon Rector niet installeren (%1$s).</string>
+    <string name="uninstall_old">Oude Rector verwijderen</string>
+    <string name="retry">Opnieuw proberen</string>
+    <string name="copy_details">Details kopiëren</string>
+    <string name="copied">Gekopieerd</string>
+
+    <!-- how it works -->
+    <string name="how_title">Hoe werkt het?</string>
+    <string name="how_body"><b>Wat gebeurt er?</b>\nDe patcher leest de Magister-app die al op je telefoon staat, voegt de verbeteringen van Rector toe en installeert het resultaat als een aparte app: Rector. Dat gebeurt helemaal op je telefoon.\n\n<b>Waarom zo?</b>\nDe Magister-app is van Sanoma Schoologica (vroeger Iddink Digital) en valt onder het auteursrecht. Daarom verspreid ik nooit de app van Magister zelf, alleen mijn eigen toevoegingen. En zo kan de patcher Rector ook bijwerken als er een nieuwe versie is.\n\n<b>Je gegevens</b>\nEr gaat niets naar mij: geen accountgegevens, geen data, geen statistieken. Rector praat alleen met Magister, net als de gewone app. De patcher kijkt af en toe op GitHub of er een update is.\n\n<b>De sleutel</b>\nRector wordt ondertekend met een sleutel die alleen op deze telefoon bestaat. Daardoor kan niemand anders een nep-update over jouw Rector heen zetten. Verwijder je de patcher, of krijg je een nieuwe telefoon? Dan installeer je Rector gewoon opnieuw en log je opnieuw in.\n\n<b>Magister laten staan</b>\nLaat Magister geïnstalleerd. Rector staat ernaast en de patcher heeft Magister nodig om updates te maken.\n\n<b>Updates</b>\nAls er een nieuwe versie van Rector is, krijg je een melding. Tik erop en kies Bijwerken. Je blijft ingelogd.\n\n<b>Verwijderen</b>\nHoud het icoon van Rector ingedrukt en kies Verwijderen. Magister blijft gewoon werken.\n\n<b>Problemen</b>\n• <i>Play Protect waarschuwt:</i> tik op Meer details en dan op Toch installeren. Rector komt niet uit de Play Store, daarom waarschuwt Android.\n• <i>App niet geïnstalleerd:</i> er staat waarschijnlijk een Rector met een andere sleutel. Verwijder die eerst.\n• <i>Te weinig opslag:</i> maak ongeveer 300 MB vrij.\n• <i>Magister is bijgewerkt en Rector werkt niet meer:</i> wacht op een update van Rector.</string>
+
+    <!-- settings -->
+    <string name="settings_title">Instellingen</string>
+    <string name="ok">OK</string>
+    <string name="updates_title">Updates</string>
+    <string name="updates_auto">Elke dag automatisch controleren</string>
+    <string name="updates_now">Nu controleren</string>
+    <string name="updates_none">Je hebt de nieuwste versie.</string>
+    <string name="updates_found">Er is een update. Ga terug om bij te werken.</string>
+    <string name="updates_failed">Kon niet controleren. Ben je online?</string>
+    <string name="about_title">Over</string>
+    <string name="about_versions">Patcher %1$s · Rector-pakket %2$s\nMagister: %3$s\nRector op deze telefoon: %4$s</string>
+    <string name="not_installed">niet geïnstalleerd</string>
+    <string name="about_unofficial">Rector is onofficieel en niet verbonden aan Magister, Schoologica, Sanoma of Iddink. Magister is een product van Sanoma Schoologica B.V. (vroeger Iddink Digital).</string>
+    <string name="about_github">Rector op GitHub</string>
+    <string name="license_rector">Licentie</string>
+    <string name="license_others">Open-source licenties</string>
+
+    <!-- notifications -->
+    <string name="ch_work">Rector maken</string>
+    <string name="ch_updates">Updates</string>
+    <string name="n_working">Rector wordt gemaakt…</string>
+    <string name="n_ready">Rector is klaar om te installeren</string>
+    <string name="n_ready_body">Tik om de installatie af te maken.</string>
+    <string name="n_update">Update voor Rector</string>
+    <string name="n_update_body">Versie %1$s is beschikbaar. Tik om bij te werken.</string>
+    <string name="n_patcher">Update voor de Rector Patcher</string>
+    <string name="n_patcher_body">Er is een nieuwe versie van de patcher. Tik om hem te downloaden.</string>
+    <string name="n_failed">Rector maken is niet gelukt</string>
+</resources>

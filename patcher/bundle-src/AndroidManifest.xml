@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Manifest fragment of a Rector bundle, compiled by aapt2 into rector-res.apk (tools/bundle.sh).
+  The engine merges it into Magister's manifest (engine: FragmentMerger):
+  application attributes overwrite, components with the same android:name are merged
+  (configChanges flags OR-ed, children appended), new components are added.
+  RECTOR_PKG stands for the patched app's package name. @xml/... refer to our own resources.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="rector.bundle">
+    <application
+        android:label="Rector"
+        android:icon="@drawable/mm_icon_blauw"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/mm_data_rules"
+        android:fullBackupContent="@xml/mm_backup_rules"
+        android:enableOnBackInvokedCallback="true">
+
+        <!-- bundle number, read by the patcher to see which version is installed (tools/bundle.sh writes the real number over the 0) -->
+        <meta-data android:name="rector.bundle" android:value="0" />
+
+        <!-- a font size change must not recreate the activity (MAUI's agenda page loses its token then) -->
+        <activity android:name="crc641c9ab02bb2548546.MainActivity" android:configChanges="fontScale" />
+
+        <!-- the app's icon in your colour (AppIcon.java): Android can only switch between launcher entries that
+             are declared here. One is on at a time. The engine takes the launcher entry of MainActivity itself away
+             (it can't be switched off without switching off the activity). -->
+        <activity-alias android:name="rector.icon.Blauw" android:targetActivity="crc641c9ab02bb2548546.MainActivity"
+            android:exported="true" android:enabled="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/mm_shortcuts" />
+        </activity-alias>
+        <activity-alias android:name="rector.icon.Indigo" android:targetActivity="crc641c9ab02bb2548546.MainActivity"
+            android:exported="true" android:enabled="false" android:icon="@drawable/mm_icon_indigo">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/mm_shortcuts" />
+        </activity-alias>
+        <activity-alias android:name="rector.icon.Paars" android:targetActivity="crc641c9ab02bb2548546.MainActivity"
+            android:exported="true" android:enabled="false" android:icon="@drawable/mm_icon_paars">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/mm_shortcuts" />
+        </activity-alias>
+        <activity-alias android:name="rector.icon.Roze" android:targetActivity="crc641c9ab02bb2548546.MainActivity"
+            android:exported="true" android:enabled="false" android:icon="@drawable/mm_icon_roze">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/mm_shortcuts" />
+        </activity-alias>
+        <activity-alias android:name="rector.icon.Rood" android:targetActivity="crc641c9ab02bb2548546.MainActivity"
+            android:exported="true" android:enabled="false" android:icon="@drawable/mm_icon_rood">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/mm_shortcuts" />
+        </activity-alias>
+        <activity-alias android:name="rector.icon.Oranje" android:targetActivity="crc641c9ab02bb2548546.MainActivity"
+            android:exported="true" android:enabled="false" android:icon="@drawable/mm_icon_oranje">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/mm_shortcuts" />
+        </activity-alias>
+        <activity-alias android:name="rector.icon.Groen" android:targetActivity="crc641c9ab02bb2548546.MainActivity"
+            android:exported="true" android:enabled="false" android:icon="@drawable/mm_icon_groen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/mm_shortcuts" />
+        </activity-alias>
+        <activity-alias android:name="rector.icon.Turquoise" android:targetActivity="crc641c9ab02bb2548546.MainActivity"
+            android:exported="true" android:enabled="false" android:icon="@drawable/mm_icon_turquoise">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/mm_shortcuts" />
+        </activity-alias>
+        <activity-alias android:name="rector.icon.Grijs" android:targetActivity="crc641c9ab02bb2548546.MainActivity"
+            android:exported="true" android:enabled="false" android:icon="@drawable/mm_icon_grijs">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/mm_shortcuts" />
+        </activity-alias>
+
+        <!-- hidden agenda WebView started before .NET startup (Prewarm.java) -->
+        <provider android:name="nl.magistermod.Prewarm" android:authorities="RECTOR_PKG.mmprewarm"
+            android:exported="false" android:initOrder="150" />
+
+        <activity android:name="nl.magistermod.ShortcutActivity" android:exported="true"
+            android:excludeFromRecents="true" android:noHistory="true" android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <service android:name="nl.magistermod.Checker" android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" android:process=":mmbg" />
+        <!-- the patcher says here when there is a newer Rector (UpdateReceiver.java) -->
+        <receiver android:name="nl.magistermod.UpdateReceiver" android:exported="true" android:process=":mmbg" />
+        <receiver android:name="nl.magistermod.DayWidget" android:exported="true" android:label="Dag" android:process=":mmbg">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/mm_day_info" />
+        </receiver>
+        <receiver android:name="nl.magistermod.NextLessonWidget" android:exported="true" android:label="Volgende les" android:process=":mmbg">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/mm_widget_info" />
+        </receiver>
+    </application>
+</manifest>

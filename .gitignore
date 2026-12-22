@@ -1,0 +1,10 @@
+/tests/build/
+/tests/.gradle/
+/tests/local.properties
+/patcher/app/src/main/assets/bundle.zip
+__pycache__/
+*.apk
+*.p12
+*.pem
+*.jks
+*.keystore

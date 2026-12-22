@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Volgende les": no card, just text with a shadow (readable on any wallpaper).
+     Classroom big on the left; time and subject/teacher next to it. The top line is
+     "VOLGENDE LES", or a cancelled lesson struck through in red. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mm_w_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:paddingLeft="12dp"
+    android:paddingRight="12dp"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp">
+    <TextView
+        android:id="@+id/mm_w_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VOLGENDE LES"
+        android:textSize="11sp"
+        android:letterSpacing="0.06"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="#E0FFFFFF"
+        android:shadowColor="#B3000000"
+        android:shadowRadius="4"
+        android:shadowDy="1"
+        android:singleLine="true"
+        android:ellipsize="end" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:baselineAligned="false">
+        <TextView
+            android:id="@+id/mm_w_room"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="14dp"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFFFF"
+            android:shadowColor="#B3000000"
+            android:shadowRadius="6"
+            android:shadowDy="1.5"
+            android:includeFontPadding="false"
+            android:singleLine="true"
+            android:visibility="gone" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/mm_w_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Geen lessen meer vandaag"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFFFF"
+                android:shadowColor="#B3000000"
+                android:shadowRadius="4"
+                android:shadowDy="1"
+                android:singleLine="true"
+                android:ellipsize="end" />
+            <TextView
+                android:id="@+id/mm_w_detail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="#EBFFFFFF"
+                android:shadowColor="#B3000000"
+                android:shadowRadius="4"
+                android:shadowDy="1"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

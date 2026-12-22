@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mm_w_bg">#FF1D2228</color>
+    <color name="mm_w_text">#FFEEF1F4</color>
+    <color name="mm_w_sub">#FFA3ACB6</color>
+    <color name="mm_w_accent">#FF6CB8FF</color>
+    <color name="mm_d_text">#FFFFFFFF</color>
+    <color name="mm_d_sub">#FFACACAF</color>
+</resources>

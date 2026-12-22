@@ -1,0 +1,7 @@
+Snelle fix voor 1.2
+
+1.2:
+- Custom kleuren voor de app en icoontje
+- Profielfoto groot zien en verbergen
+- De app start sneller op en werkt beter
+- Enorm veel bugs opgelost

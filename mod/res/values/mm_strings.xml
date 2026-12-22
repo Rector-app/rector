@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mm_widget_desc">Je volgende les van vandaag</string>
+    <string name="mm_day_desc">Je hele rooster van vandaag</string>
+    <string name="mm_sc_agenda">Agenda</string>
+    <string name="mm_sc_huiswerk">Huiswerk</string>
+    <string name="mm_sc_cijfers">Cijfers</string>
+    <string name="mm_sc_berichten">Berichten</string>
+</resources>
